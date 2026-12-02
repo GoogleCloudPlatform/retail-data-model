@@ -1,5 +1,9 @@
 # Google Retail Data Model
 
+![status: inactive](https://img.shields.io/badge/status-inactive-red.svg)
+
+This project is no longer actively developed or maintained.
+
 > The Retail Data Model is under development and SHOULD NOT be used in production
 > environments until the 1.0.0 release.
 
